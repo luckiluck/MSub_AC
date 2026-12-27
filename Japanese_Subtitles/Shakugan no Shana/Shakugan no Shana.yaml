@@ -1,0 +1,7 @@
+msubtitles:
+- source: https://raw.githubusercontent.com/luckiluck/MSub_AC/main/Japanese_Subtitles/Shakugan%20no%20Shana/
+  subtitles:
+  - season: 322
+    items:
+    - path: '%5BAI%5D%20Shakugan%20no%20Shana%20-%20S01E01.srt'
+      episode: 1
