@@ -1,0 +1,29 @@
+msubtitles:
+- source: https://raw.githubusercontent.com/luckiluck/MSub_AC/main/Japanese_Subtitles/Seiken%20Tsukai%20no%20World%20Break/
+  subtitles:
+  - season: 8339
+    items:
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E01.srt'
+      episode: 1
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E02.srt'
+      episode: 2
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E03.srt'
+      episode: 3
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E04.srt'
+      episode: 4
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E05.srt'
+      episode: 5
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E06.srt'
+      episode: 6
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E07.srt'
+      episode: 7
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E08.srt'
+      episode: 8
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E09.srt'
+      episode: 9
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E10.srt'
+      episode: 10
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E11.srt'
+      episode: 11
+    - path: '%5BAI%5D%20Seiken%20Tsukai%20no%20World%20Break%20-%20S01E12.srt'
+      episode: 12
