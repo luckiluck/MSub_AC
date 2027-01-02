@@ -1,0 +1,17 @@
+msubtitles:
+- source: https://raw.githubusercontent.com/luckiluck/MSub_AC/main/Japanese_Subtitles/Tenchi%20Muyou%21%20Ryououki%203rd%20Season/
+  subtitles:
+  - season: 500
+    items:
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E01.srt'
+      episode: 1
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E02.srt'
+      episode: 2
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E03.srt'
+      episode: 3
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E04.srt'
+      episode: 4
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E05.srt'
+      episode: 5
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%203rd%20Season%20-%20S03E06.srt'
+      episode: 6

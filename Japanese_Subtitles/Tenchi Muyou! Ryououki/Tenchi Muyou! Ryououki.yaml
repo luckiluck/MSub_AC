@@ -1,0 +1,17 @@
+msubtitles:
+- source: https://raw.githubusercontent.com/luckiluck/MSub_AC/main/Japanese_Subtitles/Tenchi%20Muyou%21%20Ryououki/
+  subtitles:
+  - season: 498
+    items:
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E01.srt'
+      episode: 1
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E02.srt'
+      episode: 2
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E03.srt'
+      episode: 3
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E04.srt'
+      episode: 4
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E05.srt'
+      episode: 5
+    - path: '%5BAI%5D%20Tenchi%20Muyou%21%20Ryououki%20-%20S01E06.srt'
+      episode: 6
