@@ -1,0 +1,17 @@
+msubtitles:
+- source: https://raw.githubusercontent.com/luckiluck/MSub_AC/main/Japanese_Subtitles/Seireitsukai%20no%20Blade%20Dance%20Specials/
+  subtitles:
+  - season: 8662
+    items:
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E01.srt'
+      episode: 1
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E02.srt'
+      episode: 2
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E03.srt'
+      episode: 3
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E04.srt'
+      episode: 4
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E05.srt'
+      episode: 5
+    - path: '%5BAI%5D%20Seireitsukai%20no%20Blade%20Dance%20Specials%20-%20S01E06.srt'
+      episode: 6
